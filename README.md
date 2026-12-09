@@ -68,6 +68,17 @@ re-download them.
 - Papers usually report the final training run, not hyperparameter search or failed runs;
   reported compute is a lower bound.
 
+## Tasks
+
+dowlading the papers scrum master - efe done
+metadata and seperation - efe
+llm pipeline & validation - gülay
+
+## Deadline 
+
+12th of January we should have initial resuşts median gpu thing
+8th of January do a checkup
+
 
 ## Status
 - [x] Collect papers and metadata (118,166 papers, 2021–2026)
