@@ -35,24 +35,12 @@ supplementary PDF is appended to the main paper.
 | NeurIPS | 2021–2026 | OpenReview | 26,951 | mostly accepted |
 | ICML | 2021–2026 | PMLR / OpenReview | 16,825 | mostly accepted |
 | CVPR | 2021–2026 | CVF Open Access | 15,710 | accepted |
-| ACL (long) | 2021–2026 | ACL Anthology | 6,773 | accepted |
-| CoRL | 2021–2026 | PMLR / OpenReview | 1,775 | accepted |
 | **Total** | | | **118,166** | |
 
 ICLR (14,848 accepted, 22,151 rejected, 12,057 withdrawn, 1,076 desk-rejected) is used for the
 acceptance analysis; the other venues are used for descriptive trends.
 PDFs (~3.35 GB of extracted text) are not stored in this repository; the scripts
 re-download them.
-
-## Feasibility (keyword scan over all 118,166 papers)
-| Reported | Papers | Share |
-|---|---:|---:|
-| GPU type or count | 67,663 | 57.3% |
-| GPU **and** training time (GPU-hours can be estimated) | 17,443 | 14.8% |
-| GPU-hours stated explicitly | 5,736 | 4.9% |
-
-Reporting rose from 35.5% (2021) to 66.1% (2026). In a 400-paper sample, the keyword
-scan and the LLM extraction agreed on 96% of papers.
 
 ## Method
 1. **Collection:** OpenReview API (metadata, decisions, reviews, PDFs); CVF, ACL Anthology
@@ -73,25 +61,18 @@ scan and the LLM extraction agreed on 96% of papers.
 
 ## Known limitations
 - We observe **reported** compute only; 43% of papers report no GPU, and reporting is
-  not random (accepted ICLR papers report GPUs more often in every year).
+  not random (accepted ICLR papers report GPUs more often in every year). We are interested in final thing that work. sorry.
 - Accepted ICLR papers are camera-ready versions while rejected ones are submission
   versions; compute details may be added after acceptance. We will check this on a sample
-  of submission vs. camera-ready versions.
+  of submission vs. camera-ready versions. We do not care about if the compute was added later after acceptance since we assume reported compute hours is not a direct criteria for acceptance.
 - Papers usually report the final training run, not hyperparameter search or failed runs;
   reported compute is a lower bound.
-- Only ICLR has public rejections, so acceptance results may not generalize to other venues.
 
-## Repository structure
-```
-colab/      notebooks: fetch papers, extract text, LLM extraction
-pipeline/   regex patterns, JSON schema, validation and analysis code
-report/     LaTeX report
-```
 
 ## Status
 - [x] Collect papers and metadata (118,166 papers, 2021–2026)
 - [x] Text extraction and keyword scan
 - [x] LLM selection and feasibility test
 - [ ] Full LLM extraction
-- [ ] Gold-set validation
+- [ ] Gold-set validation (CVPR)
 - [ ] Analysis, figures and report
