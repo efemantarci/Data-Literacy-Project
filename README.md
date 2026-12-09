@@ -22,8 +22,6 @@ We measure how much compute and hardware ML papers report, how this changed betw
      compute distribution (e.g. the share of 1-GPU papers) for accepted vs. rejected papers.
 3. **Cost:** What does the reported compute cost in 2026 cloud prices
    (GPU count × hours × hourly price per GPU model)? Only for papers that report training time.
-4. **Stretch goal — robotics:** Which robot platforms do CoRL papers use, and how does
-   the share of real-robot vs. simulation-only papers change over time?
 
 We study **association, not causation**.
 
