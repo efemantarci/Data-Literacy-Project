@@ -42,7 +42,7 @@ ICLR is used for the acceptance analysis; the other venues are used for descript
 5. **Normalization:** two-tier compute measure:
    - hardware tier for all reporting papers (GPU count × model, e.g. 8 × A100);
    - cost tier for papers with training time (GPU-hours × 2026 cloud price per GPU model).
-6. **Analysis:** 
+6. **Analysis:** Will be defined after data collection.
 ## Known limitations
 - We observe **reported** compute only; most papers report no GPU.
 - Accepted ICLR papers are camera-ready versions while rejected ones are submission
