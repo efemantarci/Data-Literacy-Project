@@ -45,8 +45,6 @@ ICLR is used for the acceptance analysis; the other venues are used for descript
 6. **Analysis:** Will be defined after data collection.
 ## Known limitations
 - We observe **reported** compute only; most papers do not report GPU.
-- Accepted ICLR papers are camera-ready versions while rejected ones are submission
-versions; compute details may be added after acceptance. We do not care about if the compute was added later after acceptance since we assume reported compute hours is not a direct criteria for acceptance.
 - Papers usually report the final training run, not hyperparameter search or failed runs; reported compute is a lower bound.
 
 ## Tasks
