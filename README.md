@@ -11,23 +11,12 @@ We measure how much compute and hardware ML papers report, how this changed betw
 2021 and 2026, and whether it is associated with acceptance.
 
 ## Research questions
-1. **Compute landscape (main):** How much compute (GPU type, GPU count, training time)
-   do papers at major ML venues report, and how has this changed from 2021 to 2026
-   and across fields (general ML, vision, NLP, robotics)?
-2. **Compute and acceptance (ICLR):** Is the amount of reported compute associated with
-   acceptance or review scores at ICLR, where rejected submissions are public?
-   - H1: Accepted ICLR papers report more compute (GPU count / hardware cost) than
-     rejected papers, after controlling for year and research area.
-   - Instead of a "minimum compute for acceptance", we compare the lower tail of the
-     compute distribution (e.g. the share of 1-GPU papers) for accepted vs. rejected papers.
-3. **Cost:** What does the reported compute cost in 2026 cloud prices
-   (GPU count × hours × hourly price per GPU model)? Only for papers that report training time.
-
-We study **association, not causation**.
+1. How much compute does an ML paper use on average and how much does it translate to dollars?.
+2. Is there a correlation between the amount of compute used and acceptance?
+3. Is there a minimum amount of compute needed to get a paper accepted?
 
 ## Data
-All sources are open access. Text was extracted from every PDF; for CVPR the separate
-supplementary PDF is appended to the main paper.
+All sources are open access. 
 
 | Venue | Years | Source | Papers | Decisions |
 |---|---|---|---:|---|
@@ -39,8 +28,6 @@ supplementary PDF is appended to the main paper.
 
 ICLR (14,848 accepted, 22,151 rejected, 12,057 withdrawn, 1,076 desk-rejected) is used for the
 acceptance analysis; the other venues are used for descriptive trends.
-PDFs (~3.35 GB of extracted text) are not stored in this repository; the scripts
-re-download them.
 
 ## Method
 1. **Collection:** OpenReview API (metadata, decisions, reviews, PDFs); CVF, ACL Anthology
@@ -55,35 +42,29 @@ re-download them.
 5. **Normalization:** two-tier compute measure:
    - hardware tier for all reporting papers (GPU count × model, e.g. 8 × A100);
    - cost tier for papers with training time (GPU-hours × 2026 cloud price per GPU model).
-6. **Analysis:** trends by year and venue; logistic regression of ICLR acceptance on
-   log compute, controlling for year, research area, number of authors and
-   (if feasible) industry vs. academic affiliation; review scores as a secondary outcome.
-
+6. **Analysis:** 
 ## Known limitations
-- We observe **reported** compute only; 43% of papers report no GPU, and reporting is
-  not random (accepted ICLR papers report GPUs more often in every year). We are interested in final thing that work. sorry.
+- We observe **reported** compute only; around 43% of papers report no GPU.
 - Accepted ICLR papers are camera-ready versions while rejected ones are submission
-  versions; compute details may be added after acceptance. We will check this on a sample
-  of submission vs. camera-ready versions. We do not care about if the compute was added later after acceptance since we assume reported compute hours is not a direct criteria for acceptance.
+  versions; compute details may be added after acceptance. We do not care about if the compute was added later after acceptance since we assume reported compute hours is not a direct criteria for acceptance.
 - Papers usually report the final training run, not hyperparameter search or failed runs;
   reported compute is a lower bound.
 
 ## Tasks
 
-dowlading the papers scrum master - efe done
-metadata and seperation - efe
-llm pipeline & validation - gülay
+- downloading the papers
+- metadata and seperation
+- llm pipeline & validation
 
 ## Deadline 
 
-12th of January we should have initial resuşts median gpu thing
-8th of January do a checkup
+We should get our initial results until 8th of January.
 
 
 ## Status
 - [x] Collect papers and metadata (118,166 papers, 2021–2026)
-- [x] Text extraction and keyword scan
-- [x] LLM selection and feasibility test
+- [ ] Text extraction and keyword scan
+- [ ] LLM selection and feasibility test
 - [ ] Full LLM extraction
 - [ ] Gold-set validation (CVPR)
 - [ ] Analysis, figures and report
