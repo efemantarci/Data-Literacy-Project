@@ -38,13 +38,13 @@ ICLR is used for the acceptance analysis; the other venues are used for descript
 2. **Text extraction:** PyMuPDF over the full PDF including appendices
 3. **Compute extraction:** a regex pre-filter selects hardware-related passages, then
    an LLM extracts GPU type, count, training time, CPUs, each with an evidence sentence that can be checked against the text.
-4. **Validation:** hand-labelled gold set of papers with reported compute, probably in CVPR will be used to check our extraction pipeline.
+4. **Validation:** CVPR papers will be used as the gold dataset to validate the extraction pipeline since compute is reported with submission.
 5. **Normalization:** two-tier compute measure:
    - hardware tier for all reporting papers (GPU count × model, e.g. 8 × A100);
    - cost tier for papers with training time (GPU-hours × 2026 cloud price per GPU model).
 6. **Analysis:** Will be defined after data collection.
 ## Known limitations
-- We observe **reported** compute only; most papers report no GPU.
+- We observe **reported** compute only; most papers do not report GPU.
 - Accepted ICLR papers are camera-ready versions while rejected ones are submission
 versions; compute details may be added after acceptance. We do not care about if the compute was added later after acceptance since we assume reported compute hours is not a direct criteria for acceptance.
 - Papers usually report the final training run, not hyperparameter search or failed runs; reported compute is a lower bound.
@@ -57,7 +57,7 @@ versions; compute details may be added after acceptance. We do not care about if
 
 ## Deadline 
 
-We should get our initial results until 8th of January.
+We plan to get our initial results until 8th of January.
 
 
 ## Status
