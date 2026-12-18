@@ -27,7 +27,7 @@ All sources are open access.
 | ICLR | 2021–2026 | OpenReview | 50000~| accepted, rejected, withdrawn, desk-rejected + reviews |
 | NeurIPS | 2021–2026 | OpenReview | 27000~| mostly accepted |
 | ICML | 2021–2026 | PMLR / OpenReview | 17000~ | mostly accepted |
-| CVPR | 2021–2026 | CVF Open Access | 50000~ | accepted |
+| CVPR | 2021–2026 | CVF Open Access | 16000~ | accepted |
 | **Total** | | | **120000~** | |
 
 ICLR is used for the acceptance analysis; the other venues are used for descriptive trends.
