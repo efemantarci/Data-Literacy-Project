@@ -17,10 +17,9 @@ We measure how much compute and hardware ML papers report, how this changed betw
 
 ## Data
 All sources are open access. 
-OpenReview (https://openreview.net)
-CVF Open Access (https://openaccess.thecvf.com)
-ACL Anthology (https://aclanthology.org)
-PMLR (https://proceedings.mlr.press)
+- OpenReview (https://openreview.net)
+- CVF Open Access (https://openaccess.thecvf.com)
+- PMLR (https://proceedings.mlr.press)
 
 
 | Venue | Years | Source | Papers | Decisions |
