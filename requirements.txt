@@ -1,0 +1,9 @@
+beautifulsoup4==4.15.0
+pandas==3.1.2
+pyarrow==26.0.1
+pymupdf==2.3
+requests==2.34.2
+tqdm==4.70.2
+openreview-py==2.11.0
+python-dotenv==1.2.4
+streamlit==1.69.0  # for extraction testing

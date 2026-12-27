@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+
+/data/metadata/
+/data/text/
+/data/extracted/
+/data/logs/
