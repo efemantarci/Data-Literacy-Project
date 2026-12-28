@@ -15,6 +15,34 @@ We measure how much compute and hardware ML papers report, how this changed betw
 2. Is there a correlation between the amount of compute used and acceptance?
 3. Is there a minimum amount of compute needed to get a paper accepted?
 
+## Usage
+
+1. Create and activate a virtual environment, then install dependencies:
+```bash
+python -m venv venv
+source venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+2. Add your OpenReview credentials (required for `fetch_openreview.py`):
+```bash
+cp .env.example .env
+# Edit .env and fill in OPENREVIEW_USERNAME and OPENREVIEW_PASSWORD
+```
+
+3. Download papers and extract text:
+```bash
+# OpenReview: ICLR, NeurIPS (2021–2026) and ICML (2023–2026)
+python src/fetch_openreview.py
+python src/fetch_openreview.py --venue iclr_2024 --max-batches 1  # quick check (50 papers)
+
+# Proceedings: CVPR (2021–2026) and ICML (2021–2022)
+python src/fetch_proceedings.py
+python src/fetch_proceedings.py --venue cvpr_2024 --max-batches 1  # quick check (50 papers)
+```
+
+Both scripts skip already-completed batches, so you can re-run the same command to resume after an interruption.
+
 ## Data
 All sources are open access. 
 - OpenReview (https://openreview.net)

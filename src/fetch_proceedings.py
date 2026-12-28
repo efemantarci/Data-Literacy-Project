@@ -2,9 +2,9 @@
 
 Run from the project root:
     python -m pip install -r requirements.txt
-    python src/fetch_proceedings_new.py                                      # everything
-    python src/fetch_proceedings_new.py --venue cvpr_2024                    # one venue
-    python src/fetch_proceedings_new.py --venue cvpr_2024 --max-batches 1    # quick check, 50 papers
+    python src/fetch_proceedings.py                                      # everything
+    python src/fetch_proceedings.py --venue cvpr_2024                    # one venue
+    python src/fetch_proceedings.py --venue cvpr_2024 --max-batches 1    # quick check, 50 papers
 
 You can leave it running. If it stops, run the same command to continue:
 finished batches are skipped.
